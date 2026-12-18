@@ -1,8 +1,8 @@
-# Happy Vet — Android Application Documentation
+# Happy Pet — Android Application Documentation
 
 ## Project Overview
 
-Happy Vet is an Android application project designed to help pet owners access veterinary consultation services and pet health information.
+Happy Pet is an Android application project designed to help pet owners access veterinary consultation services and pet health information.
 
 ## Project Information
 
